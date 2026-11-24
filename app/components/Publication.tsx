@@ -31,6 +31,7 @@ export default function Publication({
   journal,
   doi,
   ads,
+  arxiv,
   data,
   software,
 }: PublicationProps) {
@@ -107,7 +108,7 @@ export default function Publication({
       <p>
         <span className="italic">{journal}</span>, <span>{date}</span>
       </p>
-      {(doi || ads || data) && (
+      {(doi || ads || arxiv || data || software) && (
         <div className="flex space-x-2 mt-3">
           {doi && (
             <a
@@ -127,6 +128,16 @@ export default function Publication({
               rel="noopener noreferrer"
             >
               ADS
+            </a>
+          )}
+          {arxiv && (
+            <a
+              href={arxiv}
+              className="outline-1 px-3 py-0.5 rounded text-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              arXiv
             </a>
           )}
           {data && (

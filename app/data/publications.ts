@@ -7,12 +7,24 @@ export interface Publication {
   otherAuthors?: string;
   doi?: string;
   ads?: string;
+  arxiv?: string;
   data?: string;
   software?: string;
   highlight?: boolean;
 }
 
 export const publications: Publication[] = [
+  {
+    title:
+      "Beyond the Fast Rotators: A JWST Multi-Cycle Treasury Survey of Substellar Weather",
+    author: "Natalia Oliveros-Gomez",
+    otherAuthors:
+      "Elena Manjavacas, Niall Whiteford, Caprice Phillips, Jared Bull, Kielan Hoch, Allison M. McCarthy, Beatriz Campos Estrada, Cian O'Toole, Evert Nasedkin, Stanimir Metchev, Gabriel-Dominique Marleau, Harshil Kothari, Antonia von Stauffenberg, Michael K. Plummer, Brianna I. Lacy, Fuda Nguyen, Xueqing Chen, Fei Wang, Genaro Súarez, Ben J. Sutlieff",
+    journal: "White paper, JWST Multi-Cycle Treasury Program Concepts call",
+    month: 11,
+    year: 2026,
+    arxiv: "https://arxiv.org/abs/2611.13260",
+  },
   {
     title:
       "The JWST Weather Report from the Nearest Brown Dwarfs III: Heterogeneous Clouds and Thermochemical Instabilities as Possible Drivers of WISE 1049AB’s Spectroscopic Variability",
